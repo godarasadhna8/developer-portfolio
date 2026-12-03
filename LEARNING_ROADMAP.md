@@ -26,22 +26,30 @@ Software / Full-Stack Development
 
 ## Semester 1 - Foundations
 
-Skills:
+## Skills
+- HTML5
+- CSS3
+- Responsive Design
+- JavaScript Basics
+- Git and GitHub
 - Python Basics
 - Linux Terminal
-- Git and GitHub
 
-Projects:
-- GitHub Profile README
-- CSE103 Lab Portfolio
+## Projects
+- Restaurant Website (HTML)
+- E-Commerce Landing Page
+- Restaurant Website CSS Core
+- Restaurant Website CSS Advanced
+- GitHub Portfolio
 
-Certification:
-- HackerRank Python Basic
+## Certifications
+- HackerRank Python (Basic)
+- freeCodeCamp Responsive Web Design (In Progress)
 
-Monthly Targets:
-- Solve 30 HackerRank problems
-- Complete freeCodeCamp basics
-- Build GitHub portfolio
+## Monthly Targets
+- Solve 30 HackerRank Problems
+- Complete Cat Photo App and Cafe Menu
+- Create and maintain GitHub Portfolio
 
 ---
 
