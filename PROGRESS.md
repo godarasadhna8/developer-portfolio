@@ -3,19 +3,19 @@
 # Updated: December 2026
 
 ## HackerRank
-- Profile URL : https://www.hackerrank.com/profile/YOUR_USERNAME
+- Profile URL : https://www.hackerrank.com/profile/h2601840007
 - Problems solved : 3
 - Skill test taken : Python (Basic)
 - Certificate : Pending
 
 ## LeetCode
-- Profile URL : https://leetcode.com/u/YOUR_USERNAME
+- Profile URL : https://leetcode.com/u/godarasadhna
 - Easy attempted : 2 (Two Sum, Palindrome Number)
 - Easy solved : 2
 - Medium attempted : 0
 
 ## freeCodeCamp
-- Profile URL : https://www.freecodecamp.org/YOUR_USERNAME
+- Profile URL : https://www.freecodecamp.org/godarasadhna
 - Current track : Responsive Web Design
 - Steps completed : Cat Photo App (15), Cafe Menu (13)
 
